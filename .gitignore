@@ -18,7 +18,9 @@
 !kicad_files/
 !kicad_files/**
 
-#Do ignore backups and lock files that are there only when KiCad is open
-#This is taken from a previous project and needs to be named appropriately when/if KiCad files are put into this repo
-#kicad_files/stryx_backups
-#kicad_files/~stryx.kicad_sch.lck
+#Do ignore lock files and local settings
+kicad_files/custom_esc.kicad_prl
+kicad_files/~custom_esc.kicad_pro.lck
+kicad_files/~custom_esc.kicad_sch.lck
+kicad_files/~custom_esc.kicad_pcb.lck
+
