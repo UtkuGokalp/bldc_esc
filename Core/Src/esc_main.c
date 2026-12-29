@@ -7,9 +7,19 @@
 
 #include "esc_main.h"
 #include "bldc_control.h"
+#include "stdbool.h"
 
 extern TIM_HandleTypeDef htim1;
 extern TIM_HandleTypeDef htim11;
+static volatile bool phase_update_needed = false;
+
+void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim)
+{
+	if (htim->Instance == TIM11)
+	{
+		phase_update_needed = true;
+	}
+}
 
 void esc_main(void)
 {
@@ -34,7 +44,10 @@ void esc_main(void)
 
 	while (1)
 	{
-		HAL_GPIO_TogglePin(LED_GPIO_Port, LED_Pin);
-		HAL_Delay(500);
+		if (phase_update_needed)
+		{
+			bldc_update_phase();
+			phase_update_needed = false;
+		}
 	}
 }
