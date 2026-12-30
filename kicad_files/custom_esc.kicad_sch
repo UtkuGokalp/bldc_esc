@@ -9355,30 +9355,6 @@
 		)
 		(uuid "ffba16f8-9886-4546-b2a6-b40d05d998f1")
 	)
-	(global_label "ADC_PHC"
-		(shape input)
-		(at 66.04 48.26 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "01da9bd0-9fb3-4214-93c5-697c27b97681")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 77.4919 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "PHB_P"
 		(shape input)
 		(at 132.08 92.71 180)
@@ -10411,6 +10387,30 @@
 			)
 		)
 	)
+	(global_label "ADC_PHC"
+		(shape input)
+		(at 66.04 40.64 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "82320416-24f8-412b-af34-d57e12bdfb9d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 77.4919 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "PHC"
 		(shape input)
 		(at 199.39 72.39 180)
@@ -10504,30 +10504,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "ADC_PHA"
-		(shape input)
-		(at 66.04 40.64 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a8fc9bf9-d4b1-41a6-a7ce-02d30d1363f7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 77.3105 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -10888,6 +10864,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "ADC_PHA"
+		(shape input)
+		(at 66.04 48.26 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fb62cd9d-3712-42a3-b074-de08f7b83b93")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 77.3105 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
